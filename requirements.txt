@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-openai
+langgraph
+pypdf
+sentence-transformers

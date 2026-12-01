@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+.git/
+.idea/
+.env
+eval_results.json
+Backup.py
