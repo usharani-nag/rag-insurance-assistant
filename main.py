@@ -11,11 +11,13 @@ import io
 import shutil
 from contextlib import redirect_stdout
 from pathlib import Path
+
 from langchain_chroma import Chroma
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+
 # ---------------------------------------------------------------- CONFIG
 PROJECT_FOLDER = Path(__file__).resolve().parent
 PDF_FOLDER = PROJECT_FOLDER / "documents"

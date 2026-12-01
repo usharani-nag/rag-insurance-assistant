@@ -12,7 +12,8 @@ Install:
 Save in the same folder as main.py (it reuses main.py's stages).
 """
 
-from typing import List, TypedDict
+from typing import TypedDict
+
 from langchain_core.documents import Document
 from langgraph.graph import END, START, StateGraph
 
@@ -43,7 +44,7 @@ Reply with exactly one word: SUPPORTED or UNSUPPORTED."""
 # ---------------------------------------------------------------- STATE
 class RAGState(TypedDict, total=False):
     question: str
-    docs: List[Document]
+    docs: list[Document]
     answer: str
     attempts: int
     verdict: str  # "done" or "retry"
